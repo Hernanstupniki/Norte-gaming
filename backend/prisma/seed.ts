@@ -156,15 +156,6 @@ async function main() {
         description: 'Accesorios y complementos gaming',
       },
     }),
-    prisma.category.upsert({
-      where: { slug: 'joysticks' },
-      update: {},
-      create: {
-        name: 'Joystick',
-        slug: 'joysticks',
-        description: 'Joysticks y controles para PC y consolas',
-      },
-    }),
   ]);
 
   await prisma.product.upsert({
