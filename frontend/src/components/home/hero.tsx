@@ -6,11 +6,11 @@ import { useEffect, useState } from "react";
 const CARDS = [
   {
     num: "001",
-    title: "AJAZZ AJ199\nWIRELESS",
+    title: "AJAZZ AJ199\nMAX",
     status: "LANZAMIENTO",
-    subtitle: "Mouse Gamer AJAZZ AJ199 Wireless Negro",
+    subtitle: "Mouse AJAZZ AJ199 Max Nacodexx Wireless",
     imageSrc: "/aj199_Max.png",
-    href: "/producto/mouse-gamer-ajazz-aj199-wireless-negro",
+    href: "/producto/mouse-ajazz-aj199-max-nacodexx-wireless",
   },
   {
     num: "002",
@@ -22,11 +22,11 @@ const CARDS = [
   },
   {
     num: "003",
-    title: "RAZER\nBLACKSHARK V2",
+    title: "CORSAIR HS55\nSURROUND V2",
     status: "DESTACADO",
-    subtitle: "Auricular Razer BlackShark V2",
-    imageSrc: "/razer_blackshark_v2.png",
-    href: "/producto/auricular-razer-blackshark-v2",
+    subtitle: "Auriculares Corsair HS55 Surround V2",
+    imageSrc: "/Corsair HS55 Surround V2.png",
+    href: "/producto/auricular-gamer-corsair-hs55-surround-v2",
   },
 ];
 
