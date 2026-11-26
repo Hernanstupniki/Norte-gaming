@@ -49,6 +49,12 @@ export const categories: Category[] = [
     heroLabel: "Frame advantage",
   },
   {
+    slug: "joysticks",
+    name: "Joystick",
+    description: "Controles con y sin cable para PC y consolas.",
+    heroLabel: "El control en tus manos",
+  },
+  {
     slug: "accesorios",
     name: "Accesorios",
     description: "Webcams, soportes y extras para completar tu setup.",

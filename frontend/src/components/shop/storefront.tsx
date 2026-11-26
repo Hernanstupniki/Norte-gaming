@@ -34,6 +34,10 @@ const toCanonicalCategorySlug = (value: string) => {
     return "mousepads";
   }
 
+  if (normalized.includes("joystick") || normalized.includes("gamepad")) {
+    return "joysticks";
+  }
+
   if (normalized === "mouse" || normalized === "mouses") {
     return "mouse";
   }
